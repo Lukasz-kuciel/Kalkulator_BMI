@@ -1,0 +1,14 @@
+/Users/lukasz/RiderProjects/Kalkulator_BMI/Kalkulator_BMI/bin/Debug/net10.0/Kalkulator_BMI
+/Users/lukasz/RiderProjects/Kalkulator_BMI/Kalkulator_BMI/bin/Debug/net10.0/Kalkulator_BMI.deps.json
+/Users/lukasz/RiderProjects/Kalkulator_BMI/Kalkulator_BMI/bin/Debug/net10.0/Kalkulator_BMI.runtimeconfig.json
+/Users/lukasz/RiderProjects/Kalkulator_BMI/Kalkulator_BMI/bin/Debug/net10.0/Kalkulator_BMI.dll
+/Users/lukasz/RiderProjects/Kalkulator_BMI/Kalkulator_BMI/bin/Debug/net10.0/Kalkulator_BMI.pdb
+/Users/lukasz/RiderProjects/Kalkulator_BMI/Kalkulator_BMI/obj/Debug/net10.0/Kalkulator_BMI.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lukasz/RiderProjects/Kalkulator_BMI/Kalkulator_BMI/obj/Debug/net10.0/Kalkulator_BMI.AssemblyInfoInputs.cache
+/Users/lukasz/RiderProjects/Kalkulator_BMI/Kalkulator_BMI/obj/Debug/net10.0/Kalkulator_BMI.AssemblyInfo.cs
+/Users/lukasz/RiderProjects/Kalkulator_BMI/Kalkulator_BMI/obj/Debug/net10.0/Kalkulator_BMI.csproj.CoreCompileInputs.cache
+/Users/lukasz/RiderProjects/Kalkulator_BMI/Kalkulator_BMI/obj/Debug/net10.0/Kalkulator_BMI.dll
+/Users/lukasz/RiderProjects/Kalkulator_BMI/Kalkulator_BMI/obj/Debug/net10.0/refint/Kalkulator_BMI.dll
+/Users/lukasz/RiderProjects/Kalkulator_BMI/Kalkulator_BMI/obj/Debug/net10.0/Kalkulator_BMI.pdb
+/Users/lukasz/RiderProjects/Kalkulator_BMI/Kalkulator_BMI/obj/Debug/net10.0/Kalkulator_BMI.genruntimeconfig.cache
+/Users/lukasz/RiderProjects/Kalkulator_BMI/Kalkulator_BMI/obj/Debug/net10.0/ref/Kalkulator_BMI.dll
